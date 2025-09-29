@@ -1,5 +1,4 @@
 <div style="display: flex; align-items: center;">
-  <img src="assets/poker_icon.png" alt="Poker Magician Icon" width="42"/>
   <h1 style="margin-left: 15px;">Poker Magician ♠️♦️♣️♥️</h1>
 </div>
 <br>
