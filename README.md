@@ -21,7 +21,6 @@ Poker Magician é uma calculadora de equidade de poker para Texas Hold'em, const
 1.  **Clone o repositório:**
     ```bash
     git clone https://github.com/rafa-rez/poker-magician.git
-    cd poker-magician
     ```
 
 2.  **Crie um ambiente virtual (recomendado):**
